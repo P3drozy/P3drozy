@@ -40,3 +40,26 @@ section {
 h1, h2 {
     color: #333;
 }
+
+.project {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.project h3 {
+    color: #333;
+    margin-top: 0;
+}
+
+a:hover {
+    color: #ddd;
+}
+
+#contact a {
+    color: #333;
+    font-weight: bold;
+}
