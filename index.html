@@ -20,24 +20,63 @@
 
     <section id="home">
         <h1>Welcome to my Portfolio</h1>
+        <h2>Building digital experiences</h2>
         <p>My name is Jules and I am a software engineer.</p>
+        <a href="#about" class="btn">Learn More</a>
     </section>
 
     <section id="about">
-        <h2>About me</h2>
-        <p>Details about me.</p>
+        <h2>About Me</h2>
+        <div class="about-container">
+            <img src="https://via.placeholder.com/150" alt="Profile Picture">
+            <p>Hello! I'm Jules, a passionate software engineer with experience in creating dynamic and responsive web applications. I enjoy turning complex problems into simple, beautiful, and intuitive designs. When I'm not coding, you can find me exploring the latest technology trends or enjoying a good book.</p>
+        </div>
     </section>
 
     <section id="projects">
         <h2>Projects</h2>
-        <p>Details about my projects.</p>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="https://via.placeholder.com/300x200" alt="Project 1">
+                <h3>Project One</h3>
+                <p>A brief description of the first project, highlighting the technologies used and the problem it solves.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/300x200" alt="Project 2">
+                <h3>Project Two</h3>
+                <p>A brief description of the second project, highlighting the technologies used and the problem it solves.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/300x200" alt="Project 3">
+                <h3>Project Three</h3>
+                <p>A brief description of the third project, highlighting the technologies used and the problem it solves.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
     </section>
 
     <section id="contact">
-        <h2>Contact</h2>
-        <p>How to contact me.</p>
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out! You can email me directly or connect with me on social media.</p>
+        <form action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <div class="social-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Twitter</a>
+        </div>
     </section>
 
     <script src="js/script.js"></script>
+
+    <footer>
+        <p>&copy; 2024 Jules. All rights reserved.</p>
+    </footer>
 </body>
 </html>
