@@ -1,42 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+    <title>Meu Portfólio | Desenvolvedor de Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
         <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <div class="logo">Portfólio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
             </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
         </nav>
     </header>
 
-    <section id="home">
-        <h1>Welcome to my Portfolio</h1>
-        <p>My name is Jules and I am a software engineer.</p>
-    </section>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Olá, eu sou o Jules</h1>
+                <p>Desenvolvedor de Software apaixonado por criar soluções inovadoras e eficientes.</p>
+                <a href="#projects" class="btn">Ver Meus Projetos</a>
+            </div>
+        </section>
 
-    <section id="about">
-        <h2>About me</h2>
-        <p>Details about me.</p>
-    </section>
+        <section id="about" class="container">
+            <h2>Sobre Mim</h2>
+            <div class="about-content">
+                <p>Sou um desenvolvedor de software com experiência em construir aplicações web modernas e escaláveis. Meu foco é criar experiências de usuário excepcionais com código limpo e performático.</p>
+                <p>Com domínio em tecnologias frontend e backend, busco sempre aprender novas ferramentas para resolver problemas complexos de forma criativa.</p>
+            </div>
+        </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
-        <p>Details about my projects.</p>
-    </section>
+        <section id="projects" class="container">
+            <h2>Meus Projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>E-commerce Moderno</h3>
+                    <p>Uma plataforma de vendas completa com integração de pagamentos e painel administrativo.</p>
+                    <a href="#" class="project-link">Ver Mais</a>
+                </div>
+                <div class="project-card">
+                    <h3>App de Gestão</h3>
+                    <p>Aplicativo para gerenciamento de tarefas e produtividade com sincronização em tempo real.</p>
+                    <a href="#" class="project-link">Ver Mais</a>
+                </div>
+                <div class="project-card">
+                    <h3>Dashboard de Analytics</h3>
+                    <p>Visualização de dados complexos com gráficos interativos e relatórios automatizados.</p>
+                    <a href="#" class="project-link">Ver Mais</a>
+                </div>
+            </div>
+        </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>How to contact me.</p>
-    </section>
+        <section id="contact" class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-form-container">
+                <!-- Para tornar o formulário funcional, substitua 'YOUR_FORM_ID' pelo seu ID do Formspree -->
+                <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Sua mensagem"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Jules Portfolio. Todos os direitos reservados.</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
