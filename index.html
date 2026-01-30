@@ -24,18 +24,46 @@
     </section>
 
     <section id="about">
-        <h2>About me</h2>
-        <p>Details about me.</p>
+        <h2>About Me</h2>
+        <div class="about-container">
+            <img src="https://picsum.photos/150" alt="Profile Picture" class="profile-pic">
+            <p>Details about me.</p>
+        </div>
     </section>
 
     <section id="projects">
         <h2>Projects</h2>
-        <p>Details about my projects.</p>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>Description of project 1.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>Description of project 2.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>Description of project 3.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
     </section>
 
     <section id="contact">
         <h2>Contact</h2>
-        <p>How to contact me.</p>
+        <!--
+            To make this form work, create a free account at https://formspree.io/
+            and replace YOUR_FORM_ID with your actual form ID.
+        -->
+        <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
     </section>
 
     <script src="js/script.js"></script>
