@@ -1,42 +1,89 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+    <title>Meu Portfólio | Desenvolvedor Full Stack</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
         <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <div class="logo">
+                <h4>Jules</h4>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
             </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
         </nav>
     </header>
 
-    <section id="home">
-        <h1>Welcome to my Portfolio</h1>
-        <p>My name is Jules and I am a software engineer.</p>
-    </section>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Olá, eu sou <span>Jules</span></h1>
+                <p>Engenheiro de Software & Desenvolvedor Full Stack</p>
+                <a href="#projects" class="btn">Ver Meus Trabalhos</a>
+            </div>
+        </section>
 
-    <section id="about">
-        <h2>About me</h2>
-        <p>Details about me.</p>
-    </section>
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <div class="about-content">
+                    <p>Sou um desenvolvedor apaixonado por criar soluções web elegantes e eficientes. Com experiência em diversas tecnologias modernas, foco em entregar código de alta qualidade e interfaces intuitivas.</p>
+                </div>
+            </div>
+        </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
-        <p>Details about my projects.</p>
-    </section>
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Meus Projetos</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Projeto 1</h3>
+                        <p>Descrição breve do projeto e tecnologias utilizadas.</p>
+                        <a href="#">Ver Detalhes</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Projeto 2</h3>
+                        <p>Descrição breve do projeto e tecnologias utilizadas.</p>
+                        <a href="#">Ver Detalhes</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Projeto 3</h3>
+                        <p>Descrição breve do projeto e tecnologias utilizadas.</p>
+                        <a href="#">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>How to contact me.</p>
-    </section>
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contato</h2>
+                <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <input type="text" name="name" placeholder="Seu Nome" required>
+                    <input type="email" name="email" placeholder="Seu E-mail" required>
+                    <textarea name="message" placeholder="Sua Mensagem" required></textarea>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Jules. Todos os direitos reservados.</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
